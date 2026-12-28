@@ -1,4 +1,4 @@
-D.A.C is a kernal level and server sided anticheat for unity to use as a open source security feature to your project.
+D.A.C is a kernel level and server sided anticheat for unity to use as a open source security feature to your project.
 
 
 
